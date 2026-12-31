@@ -1,4 +1,6 @@
 import React from 'react';
+import { MapPin } from 'lucide-react';
+import { GOOGLE_MAPS_DIRECTIONS_URL } from '../utils/geolocation';
 import { openWhatsApp } from '../utils/whatsapp';
 import { WhatsAppIcon } from './icons/WhatsAppIcon';
 
@@ -36,6 +38,18 @@ export const Footer: React.FC<FooterProps> = ({ isActive, onNavigate }) => {
           <p className="text-[11px] sm:text-xs md:text-sm text-dispatch-muted max-w-xl lg:max-w-3xl mx-auto leading-relaxed text-center px-2">
             45-Day comprehensive U.S. truck dispatch training course. Practical instruction covering load boards, broker negotiation, rate confirmations, billing, and career preparation.
           </p>
+          <a
+            href={GOOGLE_MAPS_DIRECTIONS_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-1.5 text-[11px] sm:text-xs text-white/80 hover:text-dispatch-yellow transition-colors pt-0.5"
+          >
+            <MapPin className="w-3.5 h-3.5 text-dispatch-yellow shrink-0" />
+            <span>Mallawala Road, Zira, Punjab 142047</span>
+            <span className="text-dispatch-yellow font-semibold underline underline-offset-4 decoration-dispatch-yellow/40">
+              Get Directions →
+            </span>
+          </a>
         </div>
 
         {/* 2 Side-by-Side Columns: Direct Contact on Left, 45-Day Curriculum on Right (Centered Grid & Text) */}

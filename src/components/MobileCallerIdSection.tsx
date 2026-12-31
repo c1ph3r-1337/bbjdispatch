@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phone } from 'lucide-react';
+import { Navigation, Phone } from 'lucide-react';
 import { DesktopCraneHotline } from './desktop/DesktopCraneHotline';
 import { SlideToActionButton } from './mobile/SlideToActionButton';
 import { openDialer, openWhatsApp } from '../utils/whatsapp';
@@ -72,14 +72,27 @@ export const MobileCallerIdSection: React.FC<MobileCallerIdSectionProps> = ({
           <p className="text-[11px] text-white/60 leading-tight mt-0.5">
             District Ferozepur, Punjab 142047
           </p>
-          <a
-            href={distanceInfo.googleMapsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block text-[11px] font-mono text-dispatch-yellow font-semibold mt-1 hover:underline cursor-pointer"
-          >
-            ~{distanceInfo.roadDistanceKm} km • {distanceInfo.drivingTime} from {distanceInfo.city}
-          </a>
+          <div className="flex items-center justify-center flex-wrap gap-x-2.5 gap-y-1 mt-1">
+            <a
+              href={distanceInfo.googleMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block text-[11px] font-mono text-dispatch-yellow font-semibold hover:underline cursor-pointer"
+            >
+              ~{distanceInfo.roadDistanceKm} km • {distanceInfo.drivingTime} from {distanceInfo.city}
+            </a>
+            <span className="text-white/25 text-[10px]">•</span>
+            <a
+              href={distanceInfo.googleMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-[11px] font-semibold text-white hover:text-dispatch-yellow underline underline-offset-4 decoration-white/30 hover:decoration-dispatch-yellow transition-colors"
+              aria-label="Get Directions to BBJ Dispatch Academy on Google Maps"
+            >
+              <Navigation className="w-3 h-3" />
+              <span>Get Directions</span>
+            </a>
+          </div>
         </div>
 
         {/* Subtle Horizontal Divider */}
