@@ -18,6 +18,7 @@ export const SECTIONS: SectionItem[] = [
   { id: 'spotlight', label: '₹49 Demo Class' },
   { id: 'contact-banners', label: 'Admissions & Syllabus' },
   { id: 'query', label: 'Course Query' },
+  { id: 'directions', label: 'Campus Directions' },
   { id: 'footer', label: 'Campus & Directory' },
 ];
 

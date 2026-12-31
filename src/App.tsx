@@ -10,6 +10,7 @@ import { Testimonials } from './components/Testimonials';
 import { SpotlightCTA } from './components/SpotlightCTA';
 import { ContactBanners } from './components/ContactBanners';
 import { CourseQuerySection } from './components/CourseQuerySection';
+import { CampusDirectionsSection } from './components/CampusDirectionsSection';
 import { Footer } from './components/Footer';
 import { EnrollModal } from './components/EnrollModal';
 import { MobileBottomDock } from './components/mobile/MobileBottomDock';
@@ -503,13 +504,18 @@ export const App: React.FC = () => {
           onOpenSyllabusModal={handleOpenSyllabus}
         />
 
-        {/* 10. Dedicated Course Query Section (Last Second / Penultimate) */}
+        {/* 10. Dedicated Course Query Section */}
         <CourseQuerySection
           isActive={activeSection === 'query'}
         />
+
+        {/* 11. Dedicated Campus Directions Section */}
+        <CampusDirectionsSection
+          isActive={activeSection === 'directions'}
+        />
       </main>
 
-      {/* 11. Simple, Practical & Elegant Footer */}
+      {/* 12. Simple, Practical & Elegant Footer */}
       <Footer
         isActive={activeSection === 'footer'}
         onOpenEnrollModal={handleOpenEnroll}
