@@ -61,9 +61,14 @@ export const MobileCallerIdSection: React.FC<MobileCallerIdSectionProps> = ({
 
         {/* 3. Campus Location (Centered directly beneath crane) */}
         <div className="reveal-item delay-3 text-center w-full mt-1 mb-1.5 px-2">
-          <h3 className="text-sm sm:text-base font-bold text-white tracking-tight leading-snug">
+          <a
+            href={distanceInfo.googleMapsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm sm:text-base font-bold text-white hover:text-dispatch-yellow tracking-tight leading-snug transition-colors inline-block"
+          >
             Mallawala Road, Zira Campus
-          </h3>
+          </a>
           <p className="text-[11px] text-white/60 leading-tight mt-0.5">
             District Ferozepur, Punjab 142047
           </p>

@@ -51,9 +51,14 @@ export const DesktopCraneHotline: React.FC<DesktopCraneHotlineProps> = ({ isActi
           <div className="flex items-start gap-2.5">
             <MapPin className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-dispatch-yellow stroke-[2] shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs sm:text-[13px] xl:text-sm font-bold text-white tracking-tight leading-snug">
+              <a
+                href={distanceInfo.googleMapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-xs sm:text-[13px] xl:text-sm font-bold text-white hover:text-dispatch-yellow tracking-tight leading-snug transition-colors inline-block"
+              >
                 Mallawala Road, Zira Campus
-              </h3>
+              </a>
               <p className="text-[9.5px] sm:text-[10px] xl:text-[10.5px] text-white/60 leading-tight mt-0.5">
                 District Ferozepur, Punjab 142047
               </p>

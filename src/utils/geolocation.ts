@@ -10,12 +10,15 @@ export const ACADEMY_LOCATION = {
   district: 'Ferozepur',
   state: 'Punjab',
   pincode: '142047',
-  latitude: 30.9768,
-  longitude: 74.9877,
+  latitude: 30.9721928,
+  longitude: 74.9845734,
 };
 
 export const GOOGLE_MAPS_DIRECTIONS_URL =
-  'https://www.google.com/maps/dir/?api=1&destination=30.9768,74.9877';
+  'https://www.google.com/maps/dir/?api=1&destination=30.9721928,74.9845734';
+
+export const GOOGLE_MAPS_PLACE_URL =
+  "https://www.google.com/maps/place/30%C2%B058'19.9%22N+74%C2%B059'04.5%22E/@30.9721928,74.9819985,17z/data=!3m1!4b1!4m4!3m3!8m2!3d30.9721928!4d74.9845734?hl=en";
 
 export interface VisitorDistanceInfo {
   city: string;
@@ -88,7 +91,7 @@ export function calculateDrivingTime(
   return { durationText, roadKm };
 }
 
-const CACHE_KEY = 'bbj_visitor_geo_v4';
+const CACHE_KEY = 'bbj_visitor_geo_v5';
 const CACHE_TTL_MS = 15 * 60 * 1000; // 15 minutes TTL
 
 // Module-level in-memory cache to guarantee zero redundant network calls
